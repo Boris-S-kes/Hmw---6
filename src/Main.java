@@ -38,9 +38,9 @@ public class Main {
                 System.out.println(" track 9 ");
                 int capital = 29000;
                 double total2 = 0;
-                for ( int f = 0; f <= 12; f++) {
-                     double proCent = total2 * 1.1;
-                     total2 = capital + proCent;
+                for (int f = 0; f < 12; f++) {
+                     total2 =  total2 + total2/100;
+                     total2 =  total2 + capital;
                     System.out.println(" Месяц " + f + " сумма накоплений равна " + total2 + " рублей");
                 }
                 System.out.println(" TRACK 10 ");
